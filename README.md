@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sharonkurati28&show_icons=true&theme=tokyonight" height="150" alt="Sharon's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sharonkuratti28&show_icons=true&theme=tokyonight" height="150" alt="Sharon's GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharonkuratti28&layout=compact&theme=tokyonight" height="150" alt="Most used languages" />
 </p>
 
