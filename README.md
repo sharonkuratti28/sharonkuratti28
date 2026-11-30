@@ -83,7 +83,7 @@
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=steven-swag&theme=tokyonight" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sharonkuratti28&theme=tokyonight" alt="GitHub contribution streak" />
 </p>
 
 ---
